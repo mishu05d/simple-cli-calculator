@@ -21,8 +21,7 @@ def power(x, y):
     return x ** y
 
 def modulus(x, y):
-    """Get remainder of x divided by y (uses integer conversion for typical behavior)"""
-    # Note: Using int() for typical modulus behavior. Remove if floating-point modulus is strictly needed.
+    """Get remainder of x divided by y """
     x_int = int(x)
     y_int = int(y)
     
@@ -105,4 +104,5 @@ def calculator():
 
 # Run the calculator
 if __name__ == "__main__":
+
     calculator()
